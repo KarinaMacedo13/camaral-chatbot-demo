@@ -1,0 +1,26 @@
+[
+  {
+    "id": "camaral-que-es",
+    "title": "¿Qué es Camaral?",
+    "tags": ["camaral", "empresa", "plataforma"],
+    "content": "Camaral es una plataforma que ofrece avatares digitales para empresas, orientados a mejorar comunicación, ventas y soporte, manteniendo una experiencia consistente y escalable."
+  },
+  {
+    "id": "avatares-que-son",
+    "title": "¿Qué son avatares digitales?",
+    "tags": ["avatares", "digitales", "ia"],
+    "content": "Los avatares digitales son representaciones virtuales capaces de interactuar con personas mediante texto, voz o video, para guiar, explicar, atender consultas y apoyar procesos comerciales o de soporte."
+  },
+  {
+    "id": "casos-uso",
+    "title": "Casos de uso en ventas y soporte",
+    "tags": ["ventas", "soporte", "atencion", "clientes"],
+    "content": "En ventas: captación, calificación de leads, explicación de productos, agendamiento de demos. En soporte: resolución de preguntas frecuentes, guía paso a paso, derivación a humanos, seguimiento post-atención."
+  },
+  {
+    "id": "beneficios",
+    "title": "Beneficios para empresas",
+    "tags": ["beneficios", "empresas", "productividad"],
+    "content": "Beneficios típicos: disponibilidad 24/7, reducción de tiempos de respuesta, estandarización del mensaje, escalabilidad sin aumentar personal, mejora de experiencia del cliente y apoyo a equipos humanos."
+  }
+]
